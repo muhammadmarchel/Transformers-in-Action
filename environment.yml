@@ -1,0 +1,17 @@
+# Lingkungan conda untuk Transformers-in-Action.
+# Buat : conda env create -f environment.yml
+# Aktif: conda activate transformers-in-action
+#
+# Status: file ini BELUM divalidasi dengan conda (conda tidak terpasang di mesin
+# penyusun). Paket pip di bawah sama dengan requirements.txt yang sudah diuji pada
+# Python 3.14. Python 3.12 dipilih di sini karena paling luas didukung pustaka bab
+# lanjutan (bitsandbytes, unsloth, vllm, ray, llm-guard).
+name: transformers-in-action
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt
+      - jupyterlab

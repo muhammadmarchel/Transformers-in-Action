@@ -74,6 +74,15 @@ def test_skip_notice_and_timer(capsys):
     assert "[DILEWATI]" in capsys.readouterr().out
 
 
+def test_parse_phrasebank_lines():
+    from utils.data import LABELS, parse_phrasebank_lines
+
+    lines = ["Sales rose 5 % .@positive", "", "Profit @ fell sharply .@negative", "no label here"]
+    out = parse_phrasebank_lines(lines)
+    assert out["sentence"] == ["Sales rose 5 % .", "Profit @ fell sharply ."]  # '@' di kalimat aman (rsplit)
+    assert [LABELS[i] for i in out["label"]] == ["positive", "negative"]
+
+
 def test_environment_helpers(monkeypatch):
     assert get_device() in {"cpu", "cuda", "mps"}
     info = describe_environment(packages=("numpy",))

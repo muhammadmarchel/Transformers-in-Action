@@ -1,0 +1,43 @@
+# =============================================================================
+# Transformers-in-Action — dependensi DASAR (lokal / CPU)
+# -----------------------------------------------------------------------------
+# Versi di bawah adalah versi yang BENAR-BENAR dipakai untuk mengeksekusi
+# notebook secara lokal (Windows 11, Python 3.14.6, CPU). Lihat docs/validation_report.md.
+#
+# Pasang:   python -m pip install -r requirements.txt
+#
+# Catatan:
+# - torch di sini adalah build CPU. Untuk GPU NVIDIA, pasang torch sesuai CUDA Anda
+#   dari https://pytorch.org/get-started/locally/ SEBELUM baris lain.
+# - Dependensi khusus bab (trl, peft, bitsandbytes, unsloth, vllm, ray, wandb,
+#   captum, lime, llm-guard, langchain, llama-index, dll.) TIDAK dipasang di sini.
+#   Notebook bab terkait memasangnya pada sel pertama (Colab) dan mendaftarkannya
+#   di README bab masing-masing.
+# =============================================================================
+
+# Numerik & visualisasi
+numpy==2.5.0
+scipy==1.18.0
+pandas==3.0.3
+matplotlib==3.11.0
+scikit-learn==1.9.1
+regex==2026.9.29
+
+# Deep learning & Hugging Face
+torch==2.12.1
+transformers==5.27.1
+tokenizers==0.23.3
+accelerate==1.16.0
+datasets==5.2.0
+sentence-transformers==6.3.0
+huggingface_hub==2.8.0
+safetensors==0.8.0
+pydantic==2.14.4
+
+# Notebook, eksekusi, dan pengujian
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+pytest==9.2.0
+# Untuk membuka notebook secara interaktif (tidak dipakai saat validasi otomatis):
+# jupyterlab
