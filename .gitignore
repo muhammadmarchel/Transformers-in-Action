@@ -1,0 +1,47 @@
+# --- Materi berhak cipta: JANGAN pernah di-commit ---
+*.pdf
+book_pages/
+
+# --- Lingkungan Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Kredensial / rahasia ---
+.env
+.env.*
+*.key
+secrets*.json
+hf_token*
+wandb/
+
+# --- Data, model, dan keluaran eksperimen (unduh ulang, jangan di-commit) ---
+data/*
+!data/README.md
+outputs/
+output/
+checkpoints/
+runs/
+results/
+lightning_logs/
+ray_results/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+*.mp4
+*.wav
+*.mp3
+
+# --- Sistem operasi / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
