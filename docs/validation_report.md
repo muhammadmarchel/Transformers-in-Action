@@ -73,4 +73,5 @@ Kode pada sel-sel ini mengikuti listing buku dengan penyesuaian API yang **sudah
 ## 6. Masalah kosmetik yang diketahui
 - Beberapa sel `del model; gc.collect()` menampilkan angka hasil `gc.collect()` (mis. `32`, `65`) di Bab 9 dan 10. Ini tidak memengaruhi hasil; sel tidak dijalankan ulang hanya untuk menghilangkannya.
 - Peringatan pustaka yang tidak relevan dengan hasil tetap terlihat: `TqdmWarning` (ipywidgets tidak dipasang), "unauthenticated requests to the HF Hub" (tanpa `HF_TOKEN`), dan peringatan bf16 di CPU dari sentence-transformers.
+- Path lokal pada teks peringatan pustaka (mis. `C:\Users\<user>\...\tqdm\auto.py`) disamarkan: nama pengguna Windows diganti `<user>`. Ini satu-satunya penyuntingan pada keluaran sel, dan hanya menyangkut path pada pesan peringatan.
 - Ukuran notebook Bab 6 (1,3 MB) dan Bab 10 (2,2 MB) relatif besar karena gambar keluaran (halaman PDF, plot Captum, HTML LIME).
